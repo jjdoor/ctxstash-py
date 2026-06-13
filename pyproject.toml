@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctxstash"
+version = "0.1.0"
+description = "Pack a codebase into one LLM-ready Markdown file with a file tree and token estimate. Zero dependencies, no server."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "yyfjj" }]
+keywords = ["llm", "ai", "context", "prompt", "chatgpt", "claude", "tokens", "codebase", "cli", "developer-tools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/jjdoor/ctxstash-py"
+Repository = "https://github.com/jjdoor/ctxstash-py"
+Issues = "https://github.com/jjdoor/ctxstash-py/issues"
+
+[project.scripts]
+ctxstash = "ctxstash.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
